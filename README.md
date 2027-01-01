@@ -1,6 +1,6 @@
 # Simon Lu — personal portfolio
 
-A complete static portfolio with biography, education, project highlights, experience, skills, contact links, and a downloadable résumé. It works by opening `index.html` and can be hosted on GitHub Pages without installing anything.
+A complete static portfolio with biography, education, project highlights, experience, skills, and contact links. It works by opening `index.html` and can be hosted on GitHub Pages without installing anything.
 
 ## Open it on your computer
 
@@ -8,7 +8,7 @@ A complete static portfolio with biography, education, project highlights, exper
 2. Open the extracted `simon-portfolio` folder.
 3. Double-click `index.html` to view the website in your browser.
 
-Keep the files together. The résumé button opens the PDF inside the `assets` folder.
+Keep the files together. The portfolio preview used when sharing a link is in `assets`.
 
 ## Upload and publish on GitHub
 
@@ -29,10 +29,8 @@ Official instructions: https://docs.github.com/en/pages/quickstart
 | `index.html` | Bio, job dates, education, project descriptions, links, and skills |
 | `styles.css` | Colors, typography, spacing, and mobile layouts |
 | `script.js` | Mobile navigation, project filtering, and copy-email behavior |
-| `assets/Simon-Lu-Resume.pdf` | Replace with your newest résumé, keeping the filename |
+| `assets/simon-lu-portfolio.png` | Portfolio link preview (1200 × 627 pixels) |
 | `assets/favicon.svg` | Browser-tab monogram |
-
-The résumé download is the PDF you supplied on September 29, 2026. The website includes the coursework section you requested separately. Replace the PDF when you have an updated version.
 
 Your contact email appears in two `mailto:` links and one visible email link in `index.html`. The copy button uses the visible email automatically. Keep these links in sync if you change the address.
 
@@ -45,7 +43,7 @@ The Ataxx card currently links to your GitHub profile. Once you have confirmed i
 - Mobile navigation can be opened, closed, and dismissed with Escape.
 - Email links open the visitor’s configured email application. No messages are collected or sent by the website itself.
 - Copy email uses the browser clipboard, with a local-file fallback and clear feedback if copying is unavailable.
-- All bio content, project details, external links, and résumé links remain available without JavaScript.
+- All bio content, project details, and external links remain available without JavaScript.
 - There are no external fonts, frameworks, trackers, API keys, packages, or build tools to configure.
 - Project illustrations are conceptual visuals, not screenshots of the original applications.
 
@@ -55,4 +53,4 @@ The package is checked for JavaScript syntax, HTML structure and references, loc
 
 ## If something does not load
 
-Confirm `index.html` is at the top of the repository and that `styles.css`, `script.js`, and `assets` were uploaded alongside it. Keep the filenames and capitalization unchanged. For a PDF update, replace the existing PDF rather than adding a differently named file.
+Confirm `index.html` is at the top of the repository and that `styles.css`, `script.js`, and `assets` were uploaded alongside it. Keep the filenames and capitalization unchanged.
